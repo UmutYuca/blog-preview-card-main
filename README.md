@@ -11,6 +11,7 @@ This project was created as part of a Frontend Mentor challenge.
 
 ### Links
 
+- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/solutions/responsive-blog-preview-card-using-flexbox-TPZv6MWokA)
 - Live Site URL: [Live Demo](https://blog-preview-card-main-sigma-pink.vercel.app/)
 - Repository URL: [GitHub Repository](https://github.com/UmutYuca/blog-preview-card-main)
 
