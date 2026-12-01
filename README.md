@@ -11,9 +11,8 @@ This project was created as part of a Frontend Mentor challenge.
 
 ### Links
 
-- Solution URL: [Frontend Mentor Solution](MY_SOLUTION_URL)
-- Live Site URL: [Live Demo](MY_LIVE_SITE_URL)
-- Repository URL: [GitHub Repository](MY_REPOSITORY_URL)
+- Live Site URL: [Live Demo](https://blog-preview-card-main-sigma-pink.vercel.app/)
+- Repository URL: [GitHub Repository](https://github.com/UmutYuca/blog-preview-card-main)
 
 ## My process
 
