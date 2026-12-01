@@ -19,7 +19,6 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    font-size: 16px;
     font-family: "Figtree", sans-serif;
 }
 
@@ -49,9 +48,8 @@ body {
 }
 
 .catalog,
-.time,
-.author {
-    font-size: 14px;
+.time {
+    font-size: 12px;
 }
 
 .catalog {
@@ -67,24 +65,41 @@ body {
 .time {
     font-weight: 500;
     line-height: 1.5;
+    color: var(--gray-950);
 }
 
 .title {
     font-weight: 800;
-    font-size: 24px;
+    font-size: 20px;
     line-height: 1.5;
+}
+
+.title a {
+    text-decoration: none;
+    color: var(--gray-950);
+}
+
+.title a:hover, 
+.title a:focus-visible {
+    color: var(--yellow);
+}
+
+.title a:focus-visible {
+    outline: 2px solid var(--yellow);
+    outline-offset: 4px;
 }
 
 .text {
     font-weight: 500;
     line-height: 1.5;
+    font-size: 14px;
     color: var(--gray-500);
 }
 
 .author {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 14px;
     font-weight: 800;
 }
 
@@ -93,4 +108,22 @@ body {
     width: 32px;
     border-radius: 50%;
     object-fit: cover;
+}
+
+.author-name {
+    font-size: 14px;
+    color: var(--gray-950);
+}
+
+@media (min-width: 768px) {
+    .catalog,
+    .time {
+        font-size: 14px;
+    }
+    .title {
+        font-size: 24px;
+    }
+    .text {
+        font-size: 16px;
+    }
 }
